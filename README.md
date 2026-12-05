@@ -1,4 +1,4 @@
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/azzurid27/Logistic-Regression-Breast-Cancer/blob/main/Logistic_Regression_Breast_Cancer.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1nxywLvniaDFnMVbYOwYfXiXld3vBIdy4?usp=sharing)
 
 # Perbandingan Algoritma Supervised Learning dalam Klasifikasi Diagnosis Kanker Payudara Menggunakan Dataset Breast Cancer Wisconsin
 
