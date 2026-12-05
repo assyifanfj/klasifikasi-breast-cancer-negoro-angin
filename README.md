@@ -52,9 +52,10 @@ Pembagian data: 80% data latih dan 20% data uji dengan `stratify` dan `random_st
 ## Struktur Repository
 ```
 .
+├── dataset/
+│   └── data.csv
 ├── README.md
-├── data.csv
-└── negoro-angin.ipynb
+└── negoro_angin.ipynb
 ```
 
 ## Hasil Evaluasi
