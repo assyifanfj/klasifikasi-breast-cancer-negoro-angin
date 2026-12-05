@@ -48,10 +48,12 @@ Proyek ini membangun dan membandingkan empat algoritma klasifikasi supervised le
 Pembagian data: 80% data latih dan 20% data uji dengan `stratify` dan `random_state = 25523200` (NIM ketua).
 
 ## Struktur Repository
+```
 .
 ├── README.md
 ├── data.csv
 └── negoro-angin.ipynb
+```
 
 ## Hasil Evaluasi
 
