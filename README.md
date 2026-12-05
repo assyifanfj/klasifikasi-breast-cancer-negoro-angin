@@ -48,3 +48,30 @@ Proyek ini membangun dan membandingkan empat algoritma klasifikasi supervised le
 Pembagian data: 80% data latih dan 20% data uji dengan `stratify` dan `random_state = 25523200` (NIM ketua).
 
 ## Struktur Repository
+.
+├── README.md
+├── data.csv
+└── negoro-angin.ipynb
+
+## Hasil Evaluasi
+
+> Diisi setelah semua model selesai dievaluasi.
+
+| Model | Accuracy | Precision | Recall | F1-score |
+|-------|----------|-----------|--------|----------|
+| Logistic Regression | - | - | - | - |
+| Decision Tree | - | - | - | - |
+| Random Forest | - | - | - | - |
+| Naive Bayes | - | - | - | - |
+
+**Model terbaik:** (nanti diisi setelah evaluasi)
+
+## Cara Menjalankan
+
+1. Buka notebook `.ipynb` di Google Colab.
+2. Pastikan file `data.csv` tersedia (unggah ke Colab atau ambil dari repository ini).
+3. Jalankan seluruh sel dari atas ke bawah (**Runtime > Run all**).
+
+## Teknologi
+
+Python, Google Colab, pandas, NumPy, matplotlib, seaborn, scikit-learn.
