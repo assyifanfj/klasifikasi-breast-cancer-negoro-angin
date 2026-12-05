@@ -1,6 +1,6 @@
 # Perbandingan Algoritma Supervised Learning dalam Klasifikasi Diagnosis Kanker Payudara Menggunakan Dataset Breast Cancer Wisconsin
 
-**Mata Kuliah:** Fundamental Data Science  
+**Mata Kuliah:** Fundamen Sains Data 
 **Universitas Islam Indonesia**  
 **Kelompok:** Negoro Angin
 
