@@ -1,4 +1,4 @@
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](NANTI_GANTI_PAKAI_LINK_COLAB_NOTEBOOK_FINAL)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1u1JUfPYPzaXh9WvnysG8CWOz4fhrsMDy?usp=sharing)
 
 # Perbandingan Algoritma Supervised Learning dalam Klasifikasi Diagnosis Kanker Payudara Menggunakan Dataset Breast Cancer Wisconsin
 
