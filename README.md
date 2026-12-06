@@ -66,10 +66,10 @@ Seluruh metrik dihitung pada data uji (114 sampel) dengan kelas positif ganas (M
 |-------|----------|-----------|--------|----------|
 | Logistic Regression | 0.9649 | 0.9524 | 0.9524 | 0.9524 |
 | Decision Tree | 0.9123 | 0.9000 | 0.8571 | 0.8780 |
-| Random Forest | - | - | - | - |
+| Random Forest | 0.9474 | 0.9286 | 0.9286 | 0.9286 |
 | Naive Bayes | 0.9386 | 0.9730 | 0.8571 | 0.9114 |
 
-**Model terbaik:** (diisi setelah Random Forest selesai dievaluasi)
+**Model terbaik:** Logistic Regression.
 
 ## Cara Menjalankan
 
